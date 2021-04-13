@@ -45,6 +45,9 @@
 * Added machines to DNS server
 
 ## Workstations
-
+* Went to Ethernet in Settings to configure a static IP address.
+* Set DNS to point the correct machine (domain controller/server manager)
+* Configured hostname through settings of computer.
+* Join the network Domain through settings of computer.
 
 ### Linus Servers
