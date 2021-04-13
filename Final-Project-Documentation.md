@@ -54,4 +54,4 @@
 * Configured hostname through settings of computer.
 * Join the network Domain through settings of computer.
 
-### Linus Servers
+### Linux Servers
