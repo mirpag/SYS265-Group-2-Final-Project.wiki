@@ -42,18 +42,25 @@
 
 
 ## Management Server
-* Went to ethernet in the Settings to configure the static IP address.
-* Configured hostname through settings of computer.
-* In Server Manager, selected Add Features and Roles button. Added Remote Server tools, Active Directory tools, and DNS tools.
-* Created a new Domain through the Active Directory.
-* Created Domain User Accounts, one being a normal user and the other an admin user.
-* Added Domain Controllers to the Active Directory.
-* Added machines to DNS server
+1. Went to ethernet in the Settings to configure the static IP address.
+2. Configured hostname through settings of computer.
+3. In Server Manager, selected Add Features and Roles button. Added Remote Server tools, Active Directory tools, and DNS tools.
+4. Created a new Domain through the Active Directory.
+5. Created Domain User Accounts, one being a normal user and the other an admin user.
+6. Added Domain Controllers to the Active Directory.
+7. Added machines to DNS server
 
 ## Workstations
-* Went to Ethernet in Settings to configure a static IP address.
-* Set DNS to point the correct machine (domain controller/server manager)
-* Configured hostname through settings of computer.
-* Join the network Domain through settings of computer.
+### W1
+1. Went to Ethernet in Settings to configure a static IP address.
+2. Set DNS to point the correct machine (domain controller/server manager)
+3. Configured hostname through settings of computer.
+4. Join the network Domain through settings of computer.
 
-### Linux Servers
+### W2
+1. Went to Ethernet in Settings to configure a static IP address.
+2. Set DNS to point the correct machine (domain controller/server manager)
+3. Configured hostname through settings of computer.
+4. Join the network Domain through settings of computer.
+
+## Linux Servers
