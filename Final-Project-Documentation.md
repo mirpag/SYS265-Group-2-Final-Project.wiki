@@ -38,8 +38,8 @@
 5. Click next and enter the DSRM password  
 6. Be sure that (DNS) and (GC) Capabilities is checked  
 7. Click through the rest of the wizard and restart dc02  
-8. On dc01 set the primary dns to be 127.0.0.1 and the secondary dns to be dc02's ip of `172.16.1.13`   
-9. On dc02 set the primary dns to be 127.0.0.1 and the secondary dns to be dc01's ip of `172.16.1.12`  
+8. On dc01 set the primary dns to be `127.0.0.1` and the secondary dns to be dc02's ip of `172.16.1.13`   
+9. On dc02 set the primary dns to be `127.0.0.1` and the secondary dns to be dc01's ip of `172.16.1.12`  
 10. Once that is done you now have redundant ADDS setup!  
 
 
