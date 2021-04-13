@@ -4,7 +4,9 @@
 
 
 ## Firewall
-
+1. In the VM's network adapters, cable Network adapter 2 with your group LAN (Network adapter 1 should already be set to the class WAN). Power on the machine. 
+1. Select `1` to reassign your Network Interfaces. `em0` will act as the WAN, while `em1` will act as the LAN. 
+1. Now, select `2` to set your interface IP addresses
 
 ## Domain Controllers
 ### dc01-group2
