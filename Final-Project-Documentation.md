@@ -7,6 +7,32 @@
 
 
 ### Domain Controllers
+## dc01-group2
+
+1. Boot our Windows server and change the admin password.  
+2. use `sconfig` and to set our ip address of `172.16.1.12`  
+3. use `sconfig` to change the hostname to `dc01-group01  
+4. Install the ADDS Role by entering powershell and entering this command:  
+`Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`  
+5. Configure our domain with this powershell command:  
+`Install-ADDSForest -DomainName group2.local`
+6. Restart dc01  
+7. After joining mgmnt01 to the domain, add dc01 as a managed server to mgmnt01
+
+## dc02-group2
+1. Boot our Windows server and change the admin password.  
+2. use `sconfig` and to set our ip address of `172.16.1.13`  
+3. use `sconfig` to change the hostname to `dc02-group01  
+4. use `sconfig` to set our dns server to dc01's ip of `172.16.1.12`  
+5. use `sconfig` to join our domain.  
+6. restart dc02  
+7. After joining mgmnt01 to the domain, add dc02 as a managed server to mgmnt01  
+
+## Redundant Domain Controller Setup  
+1. Using server manager on mgmnt01, Install the Active Directory and Domain Services role on dc02  
+2. Once the Install is finished, click `Promote this server to a domain controller` in the feature installation window
+3. Select `Add a domain controller to an existing domain and enter the domain `group2.local`
+4. Supply admin credentials by clicking the change box under where you enter the domain.
 
 
 ### Management Server
