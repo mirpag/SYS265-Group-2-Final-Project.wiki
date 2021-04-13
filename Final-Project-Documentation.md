@@ -3,11 +3,11 @@
 ## Environment Setup
 
 
-### Firewall
+## Firewall
 
 
-### Domain Controllers
-## dc01-group2
+## Domain Controllers
+### dc01-group2
 
 1. Boot our Windows server and change the admin password.  
 2. use `sconfig` and to set our ip address of `172.16.1.12`  
@@ -19,7 +19,7 @@
 6. Restart dc01  
 7. After joining mgmnt01 to the domain, add dc01 as a managed server to mgmnt01
 
-## dc02-group2
+### dc02-group2
 1. Boot our Windows server and change the admin password.  
 2. use `sconfig` and to set our ip address of `172.16.1.13`  
 3. use `sconfig` to change the hostname to `dc02-group01  
@@ -28,14 +28,14 @@
 6. restart dc02  
 7. After joining mgmnt01 to the domain, add dc02 as a managed server to mgmnt01  
 
-## Redundant Domain Controller Setup  
+### Redundant Domain Controller Setup  
 1. Using server manager on mgmnt01, Install the Active Directory and Domain Services role on dc02  
 2. Once the Install is finished, click `Promote this server to a domain controller` in the feature installation window
 3. Select `Add a domain controller to an existing domain and enter the domain `group2.local`
 4. Supply admin credentials by clicking the change box under where you enter the domain.
 
 
-### Management Server
+## Management Server
 * Went to ethernet in the Settings to configure the static IP address.
 * Configured hostname through settings of computer.
 * In Server Manager, selected Add Features and Roles button. Added Remote Server tools, Active Directory tools, and DNS tools.
@@ -44,7 +44,7 @@
 * Added Domain Controllers to the Active Directory.
 * Added machines to DNS server
 
-### Workstations
+## Workstations
 
 
 ### Linus Servers
