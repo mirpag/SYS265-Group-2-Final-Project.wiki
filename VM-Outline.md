@@ -8,4 +8,4 @@
 | W1,W2       | Windows 10            | *DHCP Client/Domain Joined .100-.150           |
 | MGMT2       | Ubuntu 20.04 Cloud Server            | *Ansible/Network Management *Pick a free IP outside of the DHCP range|
 | DFS1,DFS2   | Server 2019 Core            | *Distributed File System that Stores           |
-| util        | CentOS 7            | *Domain Joined                                  *172.16.1.15|
+| util        | CentOS 7            | *Domain Joined *172.16.1.15|
