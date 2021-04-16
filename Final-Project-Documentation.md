@@ -64,7 +64,7 @@
 3. Installed packages samba-common-bin samba-libs, ssd-tools, krb5-user adcli box for Kerberos will pop up, specify domain
 4. Ran sudo realm --verbose join GROUP2.LOCAL -user=group2-adm@GROUP2.LOCAL
 
-####Ansible Controller and Nodes (On MGMT2)
+#### Ansible Controller and Nodes (On MGMT2)
 1. On every linux machine, including controller, added a user named deployer and allowed it to sudo without a password
 2. Installed ansible on our controller: sudo apt install ansible sshpass python3-paramiko
 3. Generated a ssh key: ssh-keygen -t rsa -C "ansible deployer ssh key"
@@ -108,9 +108,10 @@ New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Wind
 
 
 ## Util
-1. Set up IP address and hostnanme
-2. Joined util to domain with realmd
-
+1. Configure the static IP address: `cd /etc/netplan`. Edit the file `sudo vi 00-installer-config.yaml`. Add your IP address, default gateway, and dns server(s).
+1. Change the hostname: Run the command `sudo vi /etc/hostname` and change the file to reflect the new hostname (ours was util-group2)
+1. Add a sudo user: Use the command `adduser`. This will create the /home directory for the user, while using `useradd` will not. Configure the password, and then add the user to the sudo group using the `usermod` command.
+1. Join util to domain with realmd: First install realmd `sudo yum install realmd samba samba-common oddjob-mkhomedir sssd`. Following that, join the domain `realm join --user=group2-adm@group2.local group2.local`. Confirm you have joined the domain with `realm  list`. Now you can log in as a domain user `group2-adm@group2.local`
 
 ## DFS1 & DFS2
 1. Used sconfig and configure networking, hostname & domain join then add them to server manager on mgmnt01
