@@ -2,4 +2,4 @@
 ![](https://cdn.discordapp.com/attachments/829735507713327116/831331681071398962/Final_Project_-_Group_2.png)
 
 ## Milestone 02
-![](https://media.discordapp.net/attachments/829735507713327116/831337136593698898/Final_Project_-_Group_2_1.png?width=529&height=670)
+![image](https://user-images.githubusercontent.com/70721251/115039185-3966ec80-9e9e-11eb-9440-6f304f01f0cf.png)
