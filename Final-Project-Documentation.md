@@ -49,7 +49,7 @@
 
 
 ## Management Servers
-###MGMT1
+### MGMT1
 1. Went to ethernet in the Settings to configure the static IP address.
 2. Configured hostname through settings of computer.
 3. In Server Manager, selected Add Features and Roles button. Added Remote Server tools, Active Directory tools, and DNS tools.
@@ -58,7 +58,7 @@
 6. Added Domain Controllers to the Active Directory.
 7. Added machines to DNS server
 
-###MGMT2
+### MGMT2
 1. Added user account
 2. Created realmd.comf file in /etc to specify no automatic install
 3. Installed packages samba-common-bin samba-libs, ssd-tools, krb5-user adcli box for Kerberos will pop up, specify domain
@@ -78,7 +78,7 @@
 4. Join the network Domain through settings of computer.
 
 ## Linux Servers
-###Redundant Linux DHCP
+### Redundant Linux DHCP
 1. Enabled dhcp at startup and started the dhcp service: sudo systemctl enable dhcpd, sudo systemctl start dhcpd
 2. Created/configured the /etc/dhcp/dhcpd.conf file for dhcp01 and dhcp02
 3. Disabled selinux by going into vim /etc/selinux/config and set SELINUX=disabled, rebooted machine
