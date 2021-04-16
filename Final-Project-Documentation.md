@@ -90,7 +90,9 @@
 9. Set up users on both boxes with these commands: adduser group2, password group2, usermod -aG wheel group2
 
 
-
+### Util
+1. Set up IP address and hostnanme
+2. Joined util to domain with realmd
 
 
 
