@@ -59,10 +59,19 @@
 7. Added machines to DNS server
 
 ### MGMT2
-1. Added user account
-2. Created realmd.comf file in /etc to specify no automatic install
-3. Installed packages samba-common-bin samba-libs, ssd-tools, krb5-user adcli box for Kerberos will pop up, specify domain
-4. Ran sudo realm --verbose join GROUP2.LOCAL -user=group2-adm@GROUP2.LOCAL
+1. Configure the static IP address: `cd /etc/netplan`. Edit the file `sudo vi 00-installer-config.yaml`. Add your IP address, default gateway, and dns server(s).
+2. Change the hostname: Run the command `sudo vi /etc/hostname` and change the file to reflect the new hostname (ours was mgmt2-group2)
+3. Add a sudo user: Use the command `adduser`. This will create the /home directory for the user, while using `useradd` will not. Configure the password, and then add the user to the sudo group using the `usermod` command.
+4. `cd /etc`. Created realmd.conf file in /etc to specify no automatic install `sudo vi /etc/realmd.conf`. The file will look like this:
+```   
+    [service]
+    automatic-install = no
+```
+5. Installed packages `samba-common-bin samba-libs, ssd-tools, krb5-user adcli` box for Kerberos will pop up, specify domain
+6. Ran `sudo realm --verbose join GROUP2.LOCAL -user=group2-adm@GROUP2.LOCAL`
+7. Confirm that you have joined the domain with `realm list`.
+
+_Note: Ubuntu 20 needs you to specify your domain in all caps when running the domain join command. Otherwise, this will not work_
 
 #### Ansible Controller and Nodes (On MGMT2)
 1. On every linux machine, including controller, added a user named deployer and allowed it to sudo without a password
@@ -96,15 +105,15 @@ New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Wind
 
 ## Linux Servers
 ### Redundant Linux DHCP
-1. Set up users on both boxes with these commands: adduser group2, password group2, usermod -aG wheel group2
-2. Set static IPs 172.16.1.10 and 172.16.1.11 via nmtui
-3. Set hostnames to dhcp01-group2 and dhcp02-group2
+1. Set up users on both boxes with these commands: `adduser group2`, `password group2`, `usermod -aG wheel group2`
+2. Set static IPs `172.16.1.10` and `172.16.1.11` via nmtui
+3. Set hostnames to `dhcp01-group2` and `dhcp02-group2`
 4. Added those records to dns via mgmnt01
-5. Installed bind and bind utils and dhcp: yum install bind bind-utils, yum install dhcp
-6. Set firewall rules for both servers, added dhcp service and opened port 519/tcp, 519/udp, 520/tcp, 520/udp, and reloaded firewall
-6. Disabled selinux by going into vim /etc/selinux/config and set SELINUX=disabled, rebooted machine
-7. Created/configured the /etc/dhcp/dhcpd.conf file for dhcp01 and dhcp02
-8. Enabled dhcp at startup and started the dhcp service: sudo systemctl enable dhcpd, sudo systemctl start dhcpd
+5. Installed bind and bind utils and dhcp: `yum install bind bind-utils`, `yum install dhcp`
+6. Set firewall rules for both servers, added dhcp service and opened port `519/tcp`, `519/udp`, `520/tcp`, `520/udp`, and reloaded firewall
+6. Disabled selinux by going into `vim /etc/selinux/config` and set `SELINUX=disabled`, rebooted machine
+7. Created/configured the `/etc/dhcp/dhcpd.conf` file for dhcp01 and dhcp02
+8. Enabled dhcp at startup and started the dhcp service: `sudo systemctl enable dhcpd`, `sudo systemctl start dhcpd`
 
 
 ## Util
@@ -114,13 +123,21 @@ New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Wind
 1. Join util to domain with realmd: First install realmd `sudo yum install realmd samba samba-common oddjob-mkhomedir sssd`. Following that, join the domain `realm join --user=group2-adm@group2.local group2.local`. Confirm you have joined the domain with `realm  list`. Now you can log in as a domain user `group2-adm@group2.local`
 
 ## DFS1 & DFS2
-1. Used sconfig and configure networking, hostname & domain join then add them to server manager on mgmnt01
-- IPs used: dfs01-group2 172.16.1.250, dfs02-group2 172.16.1.251
+1. Used `sconfig` and configure networking, hostname & domain join then add them to server manager on mgmnt01
+
+> IPs used: dfs01-group2 172.16.1.250, dfs02-group2 172.16.1.251
+
 2. Added 2 dns servers 172.16.1.12 & 172.16.1.13
 
-
-
-
-
-
-
+## Docker
+1. Configure the static IP address: `cd /etc/netplan`. Edit the file `sudo vi 00-installer-config.yaml`. Add your IP address, default gateway, and dns server(s).
+1. Change the hostname: Run the command `sudo vi /etc/hostname` and change the file to reflect the new hostname (ours was util-group2)
+1. Add a sudo user: Use the command `adduser`. This will create the /home directory for the user, while using `useradd` will not. Configure the password, and then add the user to the sudo group using the `usermod` command.
+1. Update your existing packages with `sudo apt update`. Install docker & docker compose: `sudo apt-get install docker-ce`, `sudo apt-get install docker-compose`.
+1. Clone this github repo to get the compose file for nextcloud and mariadb `git clone https://github.com/fearherbs1/SYS-265-Docker-Prodject-Nextcloud.git`
+1. `cd` into the `SYS-265-Docker-Prodject-Nextcloud` directory. Use `vim docker-compose.yml` to edit the passwords in the file and set your timezone.
+1. Enable docker on boot `systemctl enable docker`
+1. Start the containers with `sudo docker-compose up -d`. _The first start will take some time. The containers need to be pulled down from dockerhub_
+1. Once started, navigate to `https://(yourserverip)` and you should see the nextcloud startup page.
+1. Then click the dropdown for "Storage & Database", click MySQL/MariaDB, and enter your credentials you set up earlier,
+as well as creating an admin username and password. For the Database host field, enter: `mariadb:3306`
