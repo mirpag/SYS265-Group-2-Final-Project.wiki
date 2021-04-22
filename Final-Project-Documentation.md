@@ -11,15 +11,9 @@
     - [[MGMT1]]
     - [[MGMT2]]
     - [[Ansible Controller and Nodes (On MGMT2)]]
+4. Workstations
+    - [[W1]]
 
-
-
-## Workstations
-### W1
-1. Went to Ethernet in Settings to configure a static IP address.
-2. Set DNS to point the correct machine (domain controller/server manager)
-3. Configured hostname through settings of computer.
-4. Join the network Domain through settings of computer.
 
 ### W2
 1. Went to Ethernet in Settings to configure a static IP address.
