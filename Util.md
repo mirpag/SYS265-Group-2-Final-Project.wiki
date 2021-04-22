@@ -1,0 +1,5 @@
+## Util Setup
+1. Configure the static IP address: `cd /etc/netplan`. Edit the file `sudo vi 00-installer-config.yaml`. Add your IP address, default gateway, and dns server(s).
+1. Change the hostname: Run the command `sudo vi /etc/hostname` and change the file to reflect the new hostname (ours was util-group2)
+1. Add a sudo user: Use the command `adduser`. This will create the /home directory for the user, while using `useradd` will not. Configure the password, and then add the user to the sudo group using the `usermod` command.
+1. Join util to domain with realmd: First install realmd `sudo yum install realmd samba samba-common oddjob-mkhomedir sssd`. Following that, join the domain `realm join --user=group2-adm@group2.local group2.local`. Confirm you have joined the domain with `realm  list`. Now you can log in as a domain user `group2-adm@group2.local`
