@@ -1,0 +1,12 @@
+## Docker Setup
+1. Configure the static IP address: `cd /etc/netplan`. Edit the file `sudo vi 00-installer-config.yaml`. Add your IP address, default gateway, and dns server(s).
+1. Change the hostname: Run the command `sudo vi /etc/hostname` and change the file to reflect the new hostname (ours was util-group2)
+1. Add a sudo user: Use the command `adduser`. This will create the /home directory for the user, while using `useradd` will not. Configure the password, and then add the user to the sudo group using the `usermod` command.
+1. Update your existing packages with `sudo apt update`. Install docker & docker compose: `sudo apt-get install docker-ce`, `sudo apt-get install docker-compose`.
+1. Clone this github repo to get the compose file for nextcloud and mariadb `git clone https://github.com/fearherbs1/SYS-265-Docker-Prodject-Nextcloud.git`
+1. `cd` into the `SYS-265-Docker-Prodject-Nextcloud` directory. Use `vim docker-compose.yml` to edit the passwords in the file and set your timezone.
+1. Enable docker on boot `systemctl enable docker`
+1. Start the containers with `sudo docker-compose up -d`. _The first start will take some time. The containers need to be pulled down from dockerhub_
+1. Once started, navigate to `https://(yourserverip)` and you should see the nextcloud startup page.
+1. Then click the dropdown for "Storage & Database", click MySQL/MariaDB, and enter your credentials you set up earlier,
+as well as creating an admin username and password. For the Database host field, enter: `mariadb:3306`
