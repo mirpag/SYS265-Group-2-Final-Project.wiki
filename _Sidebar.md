@@ -35,7 +35,7 @@
 
     * [Ansible Services (On MGMT2)](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/Ansible-Services-%28On-MGMT2%29)
 
-    * [Group Policy](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/Group-Policy
+    * [Group Policy](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/Group-Policy)
     </details>
     <details>
     <summary>Workstations</summary>
