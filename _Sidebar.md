@@ -52,6 +52,8 @@
     * [Util](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/Util)
 
     * [Docker](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/Docker)
+
+    * [Linux Admins Sudo Group](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/Linux-Admins-Sudo-Group)
     </details>
     <details>
     <summary>DFS1 & DFS2</summary>
