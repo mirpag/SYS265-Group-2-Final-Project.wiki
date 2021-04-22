@@ -7,18 +7,9 @@
     - [[dc01-group2]]
     - [[dc02-group2]]
     - [[Redundant Domain Controller Setup]]
- 
+3. Management Servers
+    - [[MGMT1]]
 
-
-## Management Servers
-### MGMT1
-1. Went to ethernet in the Settings to configure the static IP address.
-2. Configured hostname through settings of computer.
-3. In Server Manager, selected Add Features and Roles button. Added Remote Server tools, Active Directory tools, and DNS tools.
-4. Created a new Domain through the Active Directory.
-5. Created Domain User Accounts, one being a normal user and the other an admin user.
-6. Added Domain Controllers to the Active Directory.
-7. Added machines to DNS server
 
 ### MGMT2
 1. Configure the static IP address: `cd /etc/netplan`. Edit the file `sudo vi 00-installer-config.yaml`. Add your IP address, default gateway, and dns server(s).
