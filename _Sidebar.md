@@ -5,6 +5,8 @@
 </details>
 <details>
 <summary>Final Project Documentation</summary>
+
+* [Final Project Environment Setup](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/Final-Project-Documentation)
 <details>
 <summary>Firewall</summary>
 
