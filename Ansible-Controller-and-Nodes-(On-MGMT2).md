@@ -14,3 +14,6 @@ New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Wind
 ```
 10. Set up our windows ansible inventory file: `vim windows-inventory`
 11. Tested our connection: `ansible windows -i windows-inventory.txt -m win_ping -u group2-adm@group2.local --ask-pass`
+
+![Ansible Linux Success](https://trello-attachments.s3.amazonaws.com/606f1d8af0bcd2547e876e0b/676x664/5329fc03f1c8005c368ad82ddffd574b/image.png)
+![Ansible Windows Success](https://trello-attachments.s3.amazonaws.com/606f1d8af0bcd2547e876e0b/943x440/00933c1156f60623d928d353b0ef6db7/image.png)
