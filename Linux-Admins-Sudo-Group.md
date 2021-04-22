@@ -1,4 +1,4 @@
-### # ### Creating a security group
+### Creating a security group
 1. In Active Directory, create a new group (Right click --> New --> Group)
 2. Name the group `linux-admins`. `Universal` for Group Scope, `Security` for Group Type
 3. Add your members within the `Properties` tab, remember to click `add`
