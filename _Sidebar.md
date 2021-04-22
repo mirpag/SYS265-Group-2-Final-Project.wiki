@@ -32,6 +32,8 @@
     * [MGMT2](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/MGMT2)
 
     * [Ansible Controller and Nodes (On MGMT2)](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/Ansible-Controller-and-Nodes-%28On-MGMT2%29)
+
+    * [Ansible Services (On MGMT2)](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/Ansible-Services-%28On-MGMT2%29)
     </details>
     <details>
     <summary>Workstations</summary>
