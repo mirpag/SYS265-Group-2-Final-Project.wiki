@@ -7,54 +7,54 @@
 <summary>Final Project Documentation</summary>
 
 * [Final Project Environment Setup](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/Final-Project-Documentation)
-<details>
-<summary>Firewall</summary>
+    <details>
+    <summary>Firewall</summary>
 
-* [Firewall](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/Firewall)
+    * [Firewall](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/Firewall)
 
-</details>
+    </details>
 
-<details>
-<summary>Domain Controllers</summary>
+    <details>
+    <summary>Domain Controllers</summary>
 
-* [dc01-group2](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/dc01-group2)
+    * [dc01-group2](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/dc01-group2)
 
-* [dc02-group2](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/dc02-group2)
+    * [dc02-group2](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/dc02-group2)
 
-* [Redundant Domain Controller Setup](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/Redundant-Domain-Controller-Setup)
-</details>
+    * [Redundant Domain Controller Setup](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/Redundant-Domain-Controller-Setup)
+    </details>
 
-<details>
-<summary>Management Servers</summary>
+    <details>
+    <summary>Management Servers</summary>
 
-* [MGMT1](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/MGMT1)
+    * [MGMT1](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/MGMT1)
 
-* [MGMT2](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/MGMT2)
+    * [MGMT2](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/MGMT2)
 
-* [Ansible Controller and Nodes (On MGMT2)](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/Ansible-Controller-and-Nodes-%28On-MGMT2%29)
-</details>
-<details>
-<summary>Workstations</summary>
+    * [Ansible Controller and Nodes (On MGMT2)](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/Ansible-Controller-and-Nodes-%28On-MGMT2%29)
+    </details>
+    <details>
+    <summary>Workstations</summary>
 
-* [W1](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/W1)
+    * [W1](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/W1)
 
-* [W2](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/W2)
-</details>
-<details>
-<summary>Linux Servers</summary>
+    * [W2](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/W2)
+    </details>
+    <details>
+    <summary>Linux Servers</summary>
 
-* [Redundant Linux DHCP](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/Redundant-Linux-DHCP)
+    * [Redundant Linux DHCP](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/Redundant-Linux-DHCP)
 
-* [Util](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/Util)
+    * [Util](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/Util)
 
-* [Docker](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/Docker)
-</details>
-<details>
-<summary>DFS1 & DFS2</summary>
+    * [Docker](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/Docker)
+    </details>
+    <details>
+    <summary>DFS1 & DFS2</summary>
 
-* [DFS1 & DFS2](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/DFS1-%26amp%3B-DFS2)
+    * [DFS1 & DFS2](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/DFS1-%26amp%3B-DFS2)
 
-</details>
+    </details>
 </details>
 <details>
 <summary>Milestones Checklist</summary>
