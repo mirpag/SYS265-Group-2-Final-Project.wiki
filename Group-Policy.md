@@ -35,7 +35,7 @@ For the following folders Right click them click properties and select `Basic - 
 
 Select `Create a folder for each user under the group path`
 
-then for the root path enter `\\group2.local\dfs-usr-folders\dfs-usr-folders\users$`
+Then for the root path enter `\\group2.local\dfs-usr-folders\dfs-usr-folders\users$`
 
 Then select the Settings tab, and in the Policy Removal section, select `Redirect the folder back to the local userprofile location when the policy is removed`
 
