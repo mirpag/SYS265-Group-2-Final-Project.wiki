@@ -29,7 +29,8 @@ On both the permissions and share tab add the `Folder Redirection Users` group a
 ```
 19. Right click to edit the gpo we just created
 20. In the Group Policy Management Editor window, navigate to User Configuration > Policies > Windows Settings > Folder Redirection.
-21. For the following folders Right click them click properties and select `Basic - Redirect everyone’s folder to the same location.`
+21. ```
+For the following folders Right click them click properties and select `Basic - Redirect everyone’s folder to the same location.`
 
 Select `Create a folder for each user under the group path`
 
@@ -37,7 +38,6 @@ then for the root path enter `\\group2.local\dfs-usr-folders\dfs-usr-folders\use
 
 Then select the Settings tab, and in the Policy Removal section, select `Redirect the folder back to the local userprofile location when the policy is removed`
 
-```
 Folders:
 `AppData(Roaming)`
 `Desktop`
