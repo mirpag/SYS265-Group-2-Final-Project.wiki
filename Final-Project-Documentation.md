@@ -21,7 +21,7 @@
     - [[Util]]
     - [[Docker]]
     - [[Linux Admins Sudo Group]]
-6. [[DFS1 & DFS2]]
+6. DFS1 & DFS2
     - [[DFS1 & DFS2 Setup]]
     - [[DFS File Share]]
 
