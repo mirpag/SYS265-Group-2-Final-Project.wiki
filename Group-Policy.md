@@ -40,16 +40,16 @@ then for the root path enter `\\group2.local\dfs-usr-folders\dfs-usr-folders\use
 Then select the Settings tab, and in the Policy Removal section, select `Redirect the folder back to the local userprofile location when the policy is removed`
 
 Folders:
-`AppData(Roaming)`
-`Desktop`
-`Start Menu`
-`Documents`
-`Pictures`
-`Music`
-`Videos`
-`Favorites`
-`Contacts`
-`Downloads`
+AppData(Roaming)
+Desktop
+Start Menu
+Documents
+Pictures
+Music
+Videos
+Favorites
+Contacts
+Downloads
 ```
 
 22. Close the group policy management editor and re enable the policy by clicking `link enabled`
