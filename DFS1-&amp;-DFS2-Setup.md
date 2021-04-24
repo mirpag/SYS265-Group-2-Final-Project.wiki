@@ -3,4 +3,4 @@
 
 > IPs used: dfs01-group2 172.16.1.250, dfs02-group2 172.16.1.251
 
-2. Added 2 dns servers 172.16.1.12 & 172.16.1.13
+2. Added 2 DNS servers 172.16.1.12 & 172.16.1.13
