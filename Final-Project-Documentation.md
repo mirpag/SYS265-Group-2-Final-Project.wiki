@@ -13,6 +13,7 @@
     - [[Ansible Controller and Nodes (On MGMT2)]]
     - [[Ansible Services (On MGMT2)]]
     - [[Group Policy]]
+    - [[Ansible Users (On MGMT2)]]
 4. Workstations
     - [[W1]]
     - [[W2]]
