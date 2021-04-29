@@ -36,6 +36,9 @@
     * [Ansible Services (On MGMT2)](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/Ansible-Services-%28On-MGMT2%29)
 
     * [Group Policy](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/Group-Policy)
+
+    * [Ansible Users (On MGMT2)](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/Ansible-Users-%28On-MGMT2%29)
+
     </details>
     <details>
     <summary>Workstations</summary>
@@ -59,6 +62,8 @@
     <summary>DFS1 & DFS2</summary>
 
     * [DFS1 & DFS2](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/DFS1-%26amp%3B-DFS2)
+
+    * [DFS1 File Share](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/DFS-File-Share)
 
     </details>
 </details>
