@@ -1,4 +1,4 @@
-## Downloading a yum package with ansible:
+## Downloading a yum package with Ansible:
 
 Using the `deployer` account, add a `yum_deploy.yml` file to the `/home/deployer/ansible-playbooks/linux` directory.
 
