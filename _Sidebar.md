@@ -64,7 +64,7 @@
     <details>
     <summary>DFS1 & DFS2</summary>
 
-    * [DFS1 & DFS2](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/DFS1-&amp;-DFS2-Setup)
+    * [DFS1 & DFS2](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/DFS1-and-DFS2-Setup)
 
     * [DFS1 File Share](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/DFS-File-Share)
 
