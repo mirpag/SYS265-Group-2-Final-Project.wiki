@@ -14,6 +14,9 @@
     - [[Ansible Services (On MGMT2)]]
     - [[Group Policy]]
     - [[Ansible Users (On MGMT2)]]
+    - [[Ansible yum Package (On MGMT2)]]
+    - [[Ansible apt Package (On MGMT2)]]
+
 4. Workstations
     - [[W1]]
     - [[W2]]
