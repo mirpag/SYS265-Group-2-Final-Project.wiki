@@ -39,6 +39,9 @@
 
     * [Ansible Users (On MGMT2)](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/Ansible-Users-%28On-MGMT2%29)
 
+    * [Ansible yum Package (On MGMT2)](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/Ansible-yum-Package-%28On-MGMT2%29)
+
+    * [Ansible apt Package (On MGMT2)](https://github.com/mirpag/SYS265-Group-2-Final-Project/wiki/Ansible-apt-Package-%28On-MGMT2%29)
     </details>
     <details>
     <summary>Workstations</summary>
