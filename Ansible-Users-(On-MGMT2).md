@@ -28,7 +28,13 @@ Run the playbook with the following command: `ansible-playbook -i linux-inventor
 
 Specify the inventory file with `-i`, user with `-u`, connection password with `-k`, privilege escalation password with `-K` 
 
+![image](https://user-images.githubusercontent.com/70721251/116571308-f7479d00-a8d8-11eb-81c0-267ef088178a.png)
+
+![image](https://user-images.githubusercontent.com/70721251/116571380-062e4f80-a8d9-11eb-84c5-e19e6085e163.png)
+
 The user will now be added to the specified host
+
+![image](https://user-images.githubusercontent.com/70721251/116571936-8654b500-a8d9-11eb-8bac-5f0d5530f110.png)
 
 ## Adding a Windows Domain User with Ansible:
 Using the deployer account, edit the `windows-inventory.txt` file. We will be adding [windows_mgmt] for our hosts.
@@ -92,4 +98,8 @@ Run the playbook with the following command: `ansible-playbook -i windows-invent
 
 Specify the inventory file with -i, user with -u, connection password with -k, privilege escalation password with -K
 
+![image](https://user-images.githubusercontent.com/70721251/116571153-d2532a00-a8d8-11eb-880d-572ad38a82c3.png)
+
 Refresh Active Directory Users and Computers. Now, the user will now be added to AD on mgmt01-group2.
+
+![image](https://user-images.githubusercontent.com/70721251/116571048-bd769680-a8d8-11eb-9797-343980685057.png)
